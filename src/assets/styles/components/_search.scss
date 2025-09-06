@@ -1,0 +1,40 @@
+@use '../variables' as *;
+
+.search {
+  margin: 1rem 0 1.5rem;
+  display: grid; 
+  gap: .75rem;
+
+  &__title { 
+    margin: 0; 
+  }
+
+  &__form { 
+    display: grid; 
+    gap: .5rem; 
+  }
+
+  &__group { 
+    display: grid; 
+    grid-template-columns: 1fr auto; gap: .5rem; 
+  }
+
+  &__input {
+    padding: .65rem .8rem; 
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,.15);
+    background: rgba(255,255,255,.04); 
+    color: $color-text;
+    outline: none; 
+    transition: border-color $transition, box-shadow $transition;
+
+    &:focus { 
+      border-color: $color-primary; 
+      box-shadow: 0 0 0 3px rgba(110,168,255,.2); }
+  }
+
+  &__hint { 
+    color: $color-muted; 
+    font-size: .9rem; 
+  }
+}

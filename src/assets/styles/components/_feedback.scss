@@ -1,0 +1,17 @@
+@use '../variables' as *;
+
+.feedback {
+  padding: .9rem 1rem; 
+  border-radius: 10px; 
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.1); 
+  color: $color-text;
+
+  &--empty { 
+    color: $color-muted; 
+  }
+  &--error { 
+    border-color: rgba($color-danger,.35); 
+    color: $color-danger; 
+    background: rgba($color-danger,.08); }
+}

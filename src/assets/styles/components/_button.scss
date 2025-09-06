@@ -1,0 +1,46 @@
+@use '../variables' as *;
+
+.button {
+  display: inline-flex; 
+  align-items: center; 
+  justify-content: center;
+  gap: .5rem; 
+  padding: .6rem .9rem; 
+  border-radius: 10px;
+  border: 1px solid transparent; cursor: pointer;
+  font-weight: 600; 
+  transition: transform $transition, background $transition, color $transition, border-color $transition;
+
+  &:active { 
+    transform: translateY(1px); 
+  }
+
+  &--primary {
+    background: linear-gradient(180deg, $color-primary 0%, $color-primary-600 100%);
+    color: #0b1020; 
+    box-shadow: $shadow;
+    &:hover { 
+      filter: brightness(1.05); 
+    }
+  }
+
+  &--ghost {
+    background: transparent; color: $color-text; 
+    border-color: rgba(255,255,255,.18);
+    &:hover { 
+      background: rgba(255,255,255,.06); 
+    }
+    &:disabled { 
+      opacity: .6; cursor: not-allowed; 
+    }
+  }
+
+  &--danger {
+    background: rgba($color-danger, .15); 
+    color: $color-danger; 
+    border-color: rgba($color-danger,.3);
+    &:hover { 
+      background: rgba($color-danger, .25); 
+    }
+  }
+}

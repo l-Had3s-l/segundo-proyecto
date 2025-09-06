@@ -1,0 +1,29 @@
+@use '../variables' as *;
+
+.header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(15, 20, 32, 0.8);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+
+  &__inner {
+    max-width: $max-width; margin: 0 auto;
+    padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+
+  &__brand {
+    font-weight: 800; letter-spacing: .3px; color: $color-text;
+  }
+
+  &__nav { display: flex; gap: .75rem; }
+
+  &__link {
+    padding: .5rem .75rem; border-radius: 8px; color: $color-muted;
+    transition: background $transition, color $transition;
+
+    &:hover { background: rgba(255,255,255,.06); color: $color-text; }
+
+    &--active { background: rgba(110,168,255,.15); color: $color-primary; }
+  }
+}

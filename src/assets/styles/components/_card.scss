@@ -1,0 +1,72 @@
+@use '../variables' as *;
+
+.card {
+  display: flex; 
+  flex-direction: column; 
+  overflow: hidden;
+  background: $color-surface; 
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: $radius; 
+  box-shadow: $shadow;
+  transition: transform $transition, box-shadow $transition;
+
+  &:hover { 
+    transform: translateY(-3px); 
+    box-shadow: 0 12px 32px rgba(0,0,0,.35); 
+  }
+
+  &__media { 
+    display: block; 
+    aspect-ratio: 2 / 3; 
+    background: #0d1221; 
+  }
+
+  &__image {
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover;
+  }
+
+  &__content { 
+    padding: .9rem; 
+    display: grid; 
+    gap: .5rem; 
+  }
+
+  &__title { 
+    font-size: 1.05rem; 
+    margin: 0; 
+  }
+
+  &__link { 
+    color: $color-text; 
+    text-decoration: none; 
+  }
+
+  &__meta { 
+    color: $color-muted; 
+    font-size: .9rem; 
+  }
+
+  &__description { 
+    color: $color-text; 
+    opacity: .9; 
+    font-size: .95rem; 
+    line-height: 1.35; 
+  }
+
+  &__actions { 
+    margin-top: .5rem; 
+    display: flex; 
+    gap: .5rem; 
+  }
+
+  &--compact {
+    .card__content { 
+      padding: .75rem; 
+    }
+    .card__title { 
+      font-size: .95rem; 
+    }
+  }
+}

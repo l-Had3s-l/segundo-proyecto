@@ -1,0 +1,44 @@
+@use 'variables' as *;
+
+*,
+*::before,
+*::after { 
+  box-sizing: border-box; 
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  color: $color-text;
+  background: radial-gradient(1200px 800px at 10% 0%, #18213a 0%, $color-bg 60%);
+}
+
+img { 
+   max-width: 100%;
+   display: block; 
+  }
+
+a { 
+  color: inherit; 
+  text-decoration: none; 
+}
+
+.main {
+  width: 100%;
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.footer {
+  border-top: 1px solid rgba(255,255,255,.06);
+  margin-top: 2rem;
+  padding: 1.25rem 1rem;
+  text-align: center;
+
+  &__text { color: $color-muted; font-size: .9rem; }
+}
